@@ -139,7 +139,7 @@ jobs:
         with:
           path: dist
           merge-multiple: true
-      - uses: pypa/gh-action-pypi-publish@v1.14.2
+      - uses: pypa/gh-action-pypi-publish@v1.14.3
         with:
           password: ${{ secrets.pypi_api }}
           packages-dir: dist
